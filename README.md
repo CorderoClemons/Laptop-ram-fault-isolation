@@ -50,7 +50,7 @@ The photographs below are from my actual troubleshooting session. The photos hav
 
 With the bottom cover removed, I identified the RAM compartment beneath the silver shielding, the internal battery and the surrounding motherboard components.
 
-![Open HP Victus laptop showing silver memory shielding, cooling fans and battery](images/01-internal-layout.jpg)
+![Open HP Victus laptop showing silver memory shielding, cooling fans and battery](01-internal-layout.jpg)
 
 *Evidence: internal layout before the memory intervention.*
 
@@ -58,7 +58,7 @@ With the bottom cover removed, I identified the RAM compartment beneath the silv
 
 I located the battery cable connector and marked it in my photo before attempting disconnection. Connector designs differ; verify the release mechanism in your own laptop's service guide.
 
-![Battery connector circled in red before disconnection](images/02-battery-connector.jpg)
+![Battery connector circled in red before disconnection](02-battery-connector.jpg)
 
 *Evidence: original connection between the battery plug and motherboard socket.*
 
@@ -66,7 +66,7 @@ I located the battery cable connector and marked it in my photo before attemptin
 
 I separated the battery plug from its motherboard socket before touching the RAM. With the charger and battery disconnected, follow the model's residual-power discharge procedure.
 
-![Battery plug visibly separated from the motherboard socket](images/03-battery-disconnected.jpg)
+![Battery plug visibly separated from the motherboard socket](03-battery-disconnected.jpg)
 
 *Evidence: battery disconnected.*
 
@@ -74,7 +74,7 @@ I separated the battery plug from its motherboard socket before touching the RAM
 
 I carefully lifted the protective shielding to reveal the memory module and retaining clips. This inspection established that the system contained one module, not the two 16 GB sticks I initially expected.
 
-![Memory chip side and retention clips in original slot beneath lifted shielding](images/04-original-memory-slot.jpg)
+![Memory chip side and retention clips in original slot beneath lifted shielding](04-original-memory-slot.jpg)
 
 *Evidence: original installed SO-DIMM.*
 
@@ -82,7 +82,7 @@ I carefully lifted the protective shielding to reveal the memory module and reta
 
 I released the retaining clips, allowed the module to rise, and removed it by its edges. The manufacturer's label and part number identified the module as Kingston ValueRAM.
 
-![Removed Kingston SO-DIMM with the model label visible and identifying codes masked](images/05-removed-memory-module.jpg)
+![Removed Kingston SO-DIMM with the model label visible and identifying codes masked](05-removed-memory-module.jpg)
 
 | Specification | Identified value |
 | --- | --- |
@@ -102,7 +102,7 @@ Specifications verified against the [Kingston datasheet](https://www.kingston.co
 
 I noticed that the notch did not align in the initial orientation. I flipped the module so the notch matched the key in the second socket, seated it at the appropriate angle, and secured it under both retaining clips. I did not buy or install a replacement module.
 
-![Same Kingston module installed in the alternate memory socket beneath the lifted shield](images/06-memory-in-second-slot.jpg)
+![Same Kingston module installed in the alternate memory socket beneath the lifted shield](06-memory-in-second-slot.jpg)
 
 *Evidence: module seated in the second slot. The photograph documents its position; it cannot independently verify insertion depth or electrical contact.*
 
